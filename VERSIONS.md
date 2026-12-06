@@ -1,0 +1,9 @@
+# Data versions
+
+Every fully tested data package is kept here, dated, so any past version can be restored.
+
+| Date | Programs | Tests | File | Fingerprint |
+|---|---|---|---|---|
+| 2026-12-06 | 117 shown (118 total) | 58 of 60 data checks, 25 of 25 scenarios | [server-package.zip](versions/2026-12-06/server-package.zip) | bd6a37ed313c |
+
+To restore a version, point the server's SOURCE file at that version's raw link and run rh-refresh.
