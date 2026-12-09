@@ -25,3 +25,7 @@ Details: `cancer-resource-db/docs/USAGE.md` in the package. Change the password:
 ## Health-system links
 
 `https://<your domain>/gundersen` opens the finder on La Crosse with Emplify Health by Gundersen's own programs first (`/?home=gundersen`). `/emplify` does the same for all of Emplify Health. Short links work after usage-setup.sh has installed the current web settings.
+
+## For programs and health systems
+
+`https://<your domain>/partner.html`: a program finds its listings and sends an update with a link to its own official page (opens their email; nothing stored). `?org=gundersen` pre-selects a health system.
