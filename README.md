@@ -18,4 +18,6 @@ Turn it on once, as root in the server console:
 
     curl -fsSL https://raw.githubusercontent.com/andywitslab/resource-hub-data/main/usage-setup.sh -o /tmp/usage-setup.sh && sudo bash /tmp/usage-setup.sh
 
+Public, totals-only impact page for each county or partner: `https://<your domain>/impact/` (e.g. `?county=WI:La%20Crosse`, `?partner=gundersen`). Search demand for the agents (county + need pairs with no or few matches): `/impact/demand.json`.
+
 Details: `cancer-resource-db/docs/USAGE.md` in the package. Change the password: `sudo rh-usage-password`.
