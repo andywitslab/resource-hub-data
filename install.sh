@@ -36,4 +36,5 @@ cd .. && mv new.zip pkg.zip && rm -rf staging && echo "$(date -u) refreshed"
 RF
 chmod +x /usr/local/bin/rh-refresh
 echo '23 * * * * root /usr/local/bin/rh-refresh >> /var/log/rh-refresh.log 2>&1' > /etc/cron.d/rh-refresh
+curl -fsSL https://raw.githubusercontent.com/andywitslab/resource-hub-data/main/fast-refresh.sh | bash || true
 echo "Resource Hub is starting at https://$(grep ^DOMAIN= .env | cut -d= -f2)" > /opt/resource-hub/READY.txt
