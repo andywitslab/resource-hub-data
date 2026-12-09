@@ -21,3 +21,7 @@ Turn it on once, as root in the server console:
 Public, totals-only impact page for each county or partner: `https://<your domain>/impact/` (e.g. `?county=WI:La%20Crosse`, `?partner=gundersen`). Search demand for the agents (county + need pairs with no or few matches): `/impact/demand.json`.
 
 Details: `cancer-resource-db/docs/USAGE.md` in the package. Change the password: `sudo rh-usage-password`.
+
+## Health-system links
+
+`https://<your domain>/gundersen` opens the finder on La Crosse with Emplify Health by Gundersen's own programs first (`/?home=gundersen`). `/emplify` does the same for all of Emplify Health. Short links work after usage-setup.sh has installed the current web settings.
