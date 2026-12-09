@@ -9,3 +9,13 @@ The server pulls `server-package.zip` nightly and reloads its database only when
 
 - `fast-refresh.sh`: one-time server setup so the server checks this repo every minute (`curl -fsSL https://raw.githubusercontent.com/andywitslab/resource-hub-data/main/fast-refresh.sh | sudo bash`).
 - `version.json`: the latest tested version; the server's `/status.html` compares itself to it.
+
+## Usage tracking and dashboard
+
+The finder counts usage anonymously (pages opened, searches with phone numbers/emails/dates/amounts/names removed, ZIP and answers, results, taps on listings). The server keeps raw IP addresses 7 days at most and stores only scrambled codes. Dashboard with filters: `https://<your domain>/usage/` (password protected).
+
+Turn it on once, as root in the server console:
+
+    curl -fsSL https://raw.githubusercontent.com/andywitslab/resource-hub-data/main/usage-setup.sh -o /tmp/usage-setup.sh && sudo bash /tmp/usage-setup.sh
+
+Details: `cancer-resource-db/docs/USAGE.md` in the package. Change the password: `sudo rh-usage-password`.
