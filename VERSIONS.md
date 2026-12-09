@@ -4,7 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
-| 2026-12-09 (12:15 pm PT) | 926 shown (Polk 123 + Iowa 395 + Wisconsin 408; new: Emplify Health by Gundersen financial assistance for La Crosse and for Hillsboro, Whitehall, Boscobel and Friendship) | 80 of 80 safety checks, 28 of 28 searches, tracking, usage, health-system and phone tests | [server-package.zip](versions/2026-12-09-usage/server-package.zip) | c6b88d46ca48 |
+| 2026-12-09 (12:40 pm PT) | 926 shown (county share sheets list each county's hospital bill help) (Polk 123 + Iowa 395 + Wisconsin 408; new: Emplify Health by Gundersen financial assistance for La Crosse and for Hillsboro, Whitehall, Boscobel and Friendship) | 80 of 80 safety checks, 28 of 28 searches, tracking, usage, health-system and phone tests | [server-package.zip](versions/2026-12-09-usage/server-package.zip) | 580fa0205e6b |
 | 2026-12-09 | 909 shown (123 Polk + 395 Iowa county/state + 391 Wisconsin) | 77 of 77 safety checks, 28 of 28 searches; opens on ZIP 54601 (La Crosse) for the Gundersen demo | [server-package.zip](versions/2026-12-09/server-package.zip) | c1d63d28bd71 |
 | 2026-12-08 | 123 shown (123 total) | 69 of 69 safety checks, 26 of 26 searches; public finder published 12:39 pm CT | [server-package.zip](versions/2026-12-08/server-package.zip) | c0bdb77728d0 |
 | 2026-12-07 | 122 shown (122 total) | 68 of 68 safety checks, 26 of 26 searches; public finder published 7 pm | [server-package.zip](versions/2026-12-07/server-package.zip) | 399829a45dfd |
