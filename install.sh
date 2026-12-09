@@ -21,7 +21,7 @@ ENV
 fi
 ufw allow OpenSSH && ufw allow 80/tcp && ufw allow 443/tcp && ufw --force enable
 docker compose up -d
-# Nightly refresh: pulls the latest tested package and reloads the database only if it changed.
+# Hourly refresh: pulls the latest tested package and reloads the database only if it changed.
 echo "${PKG_URL:-https://raw.githubusercontent.com/andywitslab/resource-hub-data/main/server-package.zip}" > /opt/resource-hub/SOURCE
 cat > /usr/local/bin/rh-refresh <<'RF'
 #!/bin/bash
@@ -35,5 +35,5 @@ cd cancer-resource-db && docker compose down && docker volume rm -f cancer-resou
 cd .. && mv new.zip pkg.zip && rm -rf staging && echo "$(date -u) refreshed"
 RF
 chmod +x /usr/local/bin/rh-refresh
-echo '23 10 * * * root /usr/local/bin/rh-refresh >> /var/log/rh-refresh.log 2>&1' > /etc/cron.d/rh-refresh
+echo '23 * * * * root /usr/local/bin/rh-refresh >> /var/log/rh-refresh.log 2>&1' > /etc/cron.d/rh-refresh
 echo "Resource Hub is starting at https://$(grep ^DOMAIN= .env | cut -d= -f2)" > /opt/resource-hub/READY.txt
