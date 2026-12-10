@@ -1,7 +1,7 @@
 {
- "version": "2026-12-10T21:52:12Z",
+ "version": "2026-12-10T22:09:48Z",
  "programs": 928,
  "data": "9a4f1a8e487c",
- "pages": "c4effd8e44af",
- "note": "Share this search; readable What's new banner; real-people card on the dashboard; cancer type shared with Cancer Education"
+ "pages": "ce78b8dbb778",
+ "note": "Readable in light and dark mode on every page (contrast test on 16 pages)"
 }
