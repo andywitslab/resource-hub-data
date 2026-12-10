@@ -4,6 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
+| 2026-12-10 (2:00 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, share-search / banner contrast / remembered answers test, usage dashboard card, all other tests | [server-package.zip](versions/2026-12-10-share-search/server-package.zip) | c4effd8e44af |
 | 2026-12-10 (1:50 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, removed-visits summary, remembered Cancer Education answers, all other tests | [server-package.zip](versions/2026-12-10-edu-remember/server-package.zip) | 1142d4027dd5 |
 | 2026-12-10 (1:30 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, usage test (only other people kept), internal-visits test, interpreter / cancer type / step test, all other tests | [server-package.zip](versions/2026-12-10-others-only/server-package.zip) | ccf5ef63de9c |
 | 2026-12-10 (1:05 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, multilingual examples / 50 translated programs / need links test, six languages, data sync, all other tests | [server-package.zip](versions/2026-12-10-ml50/server-package.zip) | b15451caf465 |
