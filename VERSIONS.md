@@ -4,6 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
+| 2026-12-10 (1:05 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, multilingual examples / 50 translated programs / need links test, six languages, data sync, all other tests | [server-package.zip](versions/2026-12-10-ml50/server-package.zip) | b15451caf465 |
 | 2026-12-10 (12:45 pm PT) | 928 shown (Polk 124 + IA 395 + WI 409; WI-WC-097 Gundersen cancer center back) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, data sync (c7 to c8), six languages, call log, best time, team, notes/alerts, push, mic, tracking, usage, phone, a11y tests | [server-package.zip](versions/2026-12-10-c8/server-package.zip) | b2d0f57cafab |
 | 2026-12-10 (12:35 pm PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, best-time / navigator-matched / team-activity test, six-language test, all other tests | [server-package.zip](versions/2026-12-10-besttime/server-package.zip) | 627a59c57b46 |
 | 2026-12-10 (12:25 pm PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, six-language test, what's new / invite / call log, team, notes/alerts, push, mic, lang, tracking, usage, a11y tests | [server-package.zip](versions/2026-12-10-languages/server-package.zip) | 975c04a07f25 |
