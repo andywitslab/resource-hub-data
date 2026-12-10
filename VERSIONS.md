@@ -4,6 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
+| 2026-12-10 (11:15 am PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, team, notes/alerts, ideas, push, mic, lang, tracking, usage, a11y tests | [server-package.zip](versions/2026-12-10-navigators/server-package.zip) | d674fe52c307 |
 | 2026-12-10 (10:55 am PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, team notes (encrypted), call helper, partner report, notes/alerts, push, mic, delta, tracking, usage, phone tests | [server-package.zip](versions/2026-12-10-teams/server-package.zip) | c89bf982044b |
 | 2026-12-10 (10:35 am PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, push/comments/usefulness/program-alert server test, notes+alerts, mic, delta, tracking, usage, phone tests; most-useful ordering, navigator digest, partner alert requests | [server-package.zip](versions/2026-12-10-partner-alerts/server-package.zip) | 2a0b8a3d60e0 |
 | 2026-12-10 (10:15 am PT) | 927 shown (Polk 124 + IA 395 + WI 408) | 79 of 80 safety checks (open: hotel near MercyOne, PC085 hidden until MercyOne's page lists hotels), 28 of 28 searches, notes/sharing/alerts, push sender, delta sync, mic, app ZIP, tracking, usage, phone tests | [server-package.zip](versions/2026-12-10-notes-alerts/server-package.zip) | abab16d7eb13 |
