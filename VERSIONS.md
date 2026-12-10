@@ -4,6 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
+| 2026-12-10 (12:35 pm PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, best-time / navigator-matched / team-activity test, six-language test, all other tests | [server-package.zip](versions/2026-12-10-besttime/server-package.zip) | 627a59c57b46 |
 | 2026-12-10 (12:25 pm PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, six-language test, what's new / invite / call log, team, notes/alerts, push, mic, lang, tracking, usage, a11y tests | [server-package.zip](versions/2026-12-10-languages/server-package.zip) | 975c04a07f25 |
 | 2026-12-10 (12:00 pm PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, what's new / invite link / call log, team, notes/alerts, ideas, push, mic, lang, tracking, usage, a11y tests | [server-package.zip](versions/2026-12-10-calls/server-package.zip) | 63eb6f5dd932 |
 | 2026-12-10 (11:15 am PT) | 927 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, team, notes/alerts, ideas, push, mic, lang, tracking, usage, a11y tests | [server-package.zip](versions/2026-12-10-navigators/server-package.zip) | d674fe52c307 |
