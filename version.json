@@ -1,7 +1,7 @@
 {
- "version": "2026-12-10T17:23:59Z",
+ "version": "2026-12-10T17:47:26Z",
  "programs": 926,
  "data": "7a354f54de0d",
- "pages": "23674a54675e",
- "note": "Mic on every copy (web, artifact, apps) + live data sync for web and apps"
+ "pages": "c79d691ffd55",
+ "note": "Mic + delta data sync for website and apps; app home ZIP; doctor-visit list; My list no longer hidden behind See results on phones"
 }
