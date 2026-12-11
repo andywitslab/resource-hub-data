@@ -4,6 +4,7 @@ Every fully tested data package is kept here, dated, so any past version can be 
 
 | Date | Programs | Tests | File | Fingerprint |
 |---|---|---|---|---|
+| 2026-12-11 (8:40 am PT) | 929 shown (data c11: Komen paused until early 2027, Family Reach clinical-trial only, WesleyLife both phones, BRUKINSA co-pay help added, HealthWell myeloma Medicare fund closed) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, contrast 16 pages light/dark, data sync c10 to c11, all other tests | [server-package.zip](versions/2026-12-11-c11/server-package.zip) | e702bc50773d |
 | 2026-12-10 (9:10 pm PT) | 928 shown (data c10: Polk run 19, PC002 hours, PC013 stay rules) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, contrast 16 pages light/dark, data sync c9 to c10, all other tests | [server-package.zip](versions/2026-12-10-c10/server-package.zip) | f2c0dc59a82e |
 | 2026-12-10 (6:05 pm PT) | 928 shown (data c9: PC079 and PC124 double-checked by the independent verifier) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, contrast 16 pages light/dark, data sync c8 to c9, all other tests | [server-package.zip](versions/2026-12-10-c9/server-package.zip) | 8b242f8ad3be |
 | 2026-12-10 (2:25 pm PT) | 928 shown (same data) | 79 of 80 safety checks (open: hotel near MercyOne), 28 of 28 searches, contrast test (16 pages, light and dark), all other tests | [server-package.zip](versions/2026-12-10-contrast/server-package.zip) | ce78b8dbb778 |
